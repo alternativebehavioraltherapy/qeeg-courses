@@ -12,6 +12,7 @@ import { SiteLayout } from "@/components/layout/SiteLayout";
 import { OwnerImage } from "@/components/media/OwnerImage";
 import { PhotoCarousel } from "@/components/media/PhotoCarousel";
 import { BeeMedicBadge } from "@/components/partners/BeeMedicBadge";
+import { CredentialMarks } from "@/components/partners/CredentialMarks";
 import { CourseListJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
 import { Button } from "@/components/ui/button";
 import {
@@ -237,6 +238,10 @@ function Home() {
             <Link to="/about">Mission and background</Link>
           </Button>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 pb-8 sm:px-6">
+        <CredentialMarks />
       </section>
 
       <section className="border-y border-border bg-surface">

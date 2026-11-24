@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { PhotoCarousel } from "@/components/media/PhotoCarousel";
 import { BeeMedicBadge } from "@/components/partners/BeeMedicBadge";
+import { CredentialMarks } from "@/components/partners/CredentialMarks";
 import { Button } from "@/components/ui/button";
 import { site } from "@/data/site";
 import { pageHead } from "@/lib/seo";
@@ -88,6 +89,8 @@ function AboutPage() {
             </dl>
           </aside>
         </section>
+
+        <CredentialMarks className="mt-16" />
 
         <section className="mt-16 rounded-xl border border-border bg-surface px-6 py-8 shadow-card sm:px-10 sm:py-10">
           <BeeMedicBadge

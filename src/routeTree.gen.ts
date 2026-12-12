@@ -16,7 +16,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CoursesRouteImport } from './routes/courses'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as ResourcesRouteImport } from './routes/resources'
-import { Route as ResourcesSimulatorRouteImport } from './routes/resources.simulator'
+import { Route as ResourcesSimulatorRouteImport } from './routes/resources_.simulator'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
 
 const IndexRoute = IndexRouteImport.update({
@@ -55,9 +55,9 @@ const ResourcesRoute = ResourcesRouteImport.update({
   getParentRoute: () => rootRouteImport,
 } as any)
 const ResourcesSimulatorRoute = ResourcesSimulatorRouteImport.update({
-  id: '/simulator',
-  path: '/simulator',
-  getParentRoute: () => ResourcesRoute,
+  id: '/resources_/simulator',
+  path: '/resources/simulator',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
   id: '/api/auth/$',
@@ -72,7 +72,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/courses': typeof CoursesRoute
   '/login': typeof LoginRoute
-  '/resources': typeof ResourcesRouteWithChildren
+  '/resources': typeof ResourcesRoute
   '/resources/simulator': typeof ResourcesSimulatorRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
 }
@@ -83,7 +83,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/courses': typeof CoursesRoute
   '/login': typeof LoginRoute
-  '/resources': typeof ResourcesRouteWithChildren
+  '/resources': typeof ResourcesRoute
   '/resources/simulator': typeof ResourcesSimulatorRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
 }
@@ -95,8 +95,8 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/courses': typeof CoursesRoute
   '/login': typeof LoginRoute
-  '/resources': typeof ResourcesRouteWithChildren
-  '/resources/simulator': typeof ResourcesSimulatorRoute
+  '/resources': typeof ResourcesRoute
+  '/resources_/simulator': typeof ResourcesSimulatorRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
 }
 export interface FileRouteTypes {
@@ -131,7 +131,7 @@ export interface FileRouteTypes {
     | '/courses'
     | '/login'
     | '/resources'
-    | '/resources/simulator'
+    | '/resources_/simulator'
     | '/api/auth/$'
   fileRoutesById: FileRoutesById
 }
@@ -142,7 +142,8 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   CoursesRoute: typeof CoursesRoute
   LoginRoute: typeof LoginRoute
-  ResourcesRoute: typeof ResourcesRouteWithChildren
+  ResourcesRoute: typeof ResourcesRoute
+  ResourcesSimulatorRoute: typeof ResourcesSimulatorRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
 }
 
@@ -197,12 +198,12 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResourcesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/resources/simulator': {
-      id: '/resources/simulator'
-      path: '/simulator'
+    '/resources_/simulator': {
+      id: '/resources_/simulator'
+      path: '/resources/simulator'
       fullPath: '/resources/simulator'
       preLoaderRoute: typeof ResourcesSimulatorRouteImport
-      parentRoute: typeof ResourcesRoute
+      parentRoute: typeof rootRouteImport
     }
     '/api/auth/$': {
       id: '/api/auth/$'
@@ -214,18 +215,6 @@ declare module '@tanstack/react-router' {
   }
 }
 
-interface ResourcesRouteChildren {
-  ResourcesSimulatorRoute: typeof ResourcesSimulatorRoute
-}
-
-const ResourcesRouteChildren: ResourcesRouteChildren = {
-  ResourcesSimulatorRoute: ResourcesSimulatorRoute,
-}
-
-const ResourcesRouteWithChildren = ResourcesRoute._addFileChildren(
-  ResourcesRouteChildren,
-)
-
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
@@ -233,7 +222,8 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   CoursesRoute: CoursesRoute,
   LoginRoute: LoginRoute,
-  ResourcesRoute: ResourcesRouteWithChildren,
+  ResourcesRoute: ResourcesRoute,
+  ResourcesSimulatorRoute: ResourcesSimulatorRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
 }
 export const routeTree = rootRouteImport

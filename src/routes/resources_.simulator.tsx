@@ -3,7 +3,7 @@ import { SiteLayout } from "@/components/layout/SiteLayout";
 import { Bench } from "@/components/simulator/Bench";
 import { pageHead } from "@/lib/seo";
 
-export const Route = createFileRoute("/resources/simulator")({
+export const Route = createFileRoute("/resources_/simulator")({
   head: () =>
     pageHead({
       title: "Brainwave Simulator",

@@ -2,7 +2,13 @@ import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 
-export function SiteLayout({ children }: { children: ReactNode }) {
+export function SiteLayout({
+  children,
+  flush = false,
+}: {
+  children: ReactNode;
+  flush?: boolean;
+}) {
   return (
     <div className="flex min-h-dvh flex-col bg-bg text-ink">
       <a
@@ -15,7 +21,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <div id="main" className="flex-1">
         {children}
       </div>
-      <SiteFooter />
+      <SiteFooter className={flush ? "mt-0" : ""} />
     </div>
   );
 }

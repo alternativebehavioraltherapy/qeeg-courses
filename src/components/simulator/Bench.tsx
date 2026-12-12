@@ -233,25 +233,48 @@ export function Bench() {
       data-theme={theme === "paper" ? "paper" : "scope"}
     >
       <div className="wrap">
-        <div className="mast">
-          <p className="kicker">Teaching scope</p>
-          <div className="seg" role="group" aria-label="Simulator theme">
+        <header className="mast">
+          <div className="brand">
+            <svg className="mark" viewBox="0 0 40 40" aria-hidden="true">
+              <path
+                d="M3 27c4.2 0 4.2-7 8.5-7s4.3 7 8.5 7 4.2-7 8.5-7 4.3 7 8.5 7"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+                opacity="0.45"
+              />
+              <path
+                className="tide"
+                d="M3 16c1.2 0 1.2-3.2 2.5-3.2S6.7 16 8 16s1.3-3.2 2.5-3.2S13.2 16 14.5 16s1.3-3.2 2.5-3.2 1.3 3.2 2.5 3.2 1.3-3.2 2.5-3.2S25.7 16 27 16s1.3-3.2 2.5-3.2S32.7 16 34 16s1.3-3.2 2.5-3.2"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+              />
+            </svg>
+            <div>
+              <p className="kicker">EEG bench</p>
+              <h1>Band & Tide</h1>
+            </div>
+          </div>
+          <div className="seg" role="group" aria-label="Chart surface">
             <button
               type="button"
               aria-pressed={theme === "scope"}
               onClick={() => setTheme("scope")}
             >
-              Dark
+              Scope
             </button>
             <button
               type="button"
               aria-pressed={theme === "paper"}
               onClick={() => setTheme("paper")}
             >
-              Light
+              Paper
             </button>
           </div>
-        </div>
+        </header>
 
         <div className="shell">
           <aside className="aside order-2 lg:order-1">

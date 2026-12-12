@@ -1,11 +1,11 @@
 import { Link } from "@tanstack/react-router";
 import { site } from "@/data/site";
 
-export function SiteFooter() {
+export function SiteFooter({ className = "" }: { className?: string }) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="mt-24 border-t border-border bg-ink text-accent-fg">
+    <footer className={`mt-24 border-t border-border bg-ink text-accent-fg ${className}`}>
       <div className="mx-auto grid max-w-6xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <img

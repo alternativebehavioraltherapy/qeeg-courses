@@ -33,7 +33,7 @@ Append an object to `src/data/gallery.ts`. It appears on Home (hero) and About.
 | Phone, email, clinic, member login URL | `src/data/site.ts` |
 | FAQ copy | `src/data/faqs.ts` |
 | Colors, fonts | `src/styles.css` (`@theme`) |
-| Nav items | `src/components/layout/SiteHeader.tsx` |
+| Nav items | `src/components/layout/SiteHeader.tsx` (Resources is a menu: standards at `/resources`, brainwave simulator at `/resources/simulator`) |
 | Resources, downloads, organization links | `src/data/resources.ts` and `/public/downloads/` |
 | Carousel photos | `src/data/gallery.ts` |
 | Course clips | `src/data/clips.ts` |

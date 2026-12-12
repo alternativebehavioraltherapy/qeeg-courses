@@ -50,7 +50,15 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link to="/resources" className="text-accent-fg/85 no-underline hover:text-accent-fg">
-                  Resources
+                  Standards, tools, and references
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/resources/simulator"
+                  className="text-accent-fg/85 no-underline hover:text-accent-fg"
+                >
+                  Brainwave Simulator
                 </Link>
               </li>
               <li>

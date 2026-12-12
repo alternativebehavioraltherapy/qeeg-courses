@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { Download } from "lucide-react";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { Button } from "@/components/ui/button";
@@ -69,6 +69,14 @@ function ResourcesPage() {
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
           The standards this program teaches from, the files used in class,
           and the organizations clinicians in this work usually need.
+        </p>
+        <p className="mt-4 text-sm">
+          <Link
+            to="/resources/simulator"
+            className="font-medium text-accent no-underline underline-offset-4 hover:underline"
+          >
+            Open the Brainwave Simulator
+          </Link>
         </p>
 
         <section className="mt-12 rounded-xl bg-surface p-6 shadow-card sm:p-10">

@@ -58,6 +58,8 @@ export type Course = {
   imageFit?: "cover" | "contain";
   featured: boolean;
   status: CourseStatus;
+  /** The one course shown as next, with a Coming soon label. */
+  nextUp?: boolean;
   modules?: CourseModule[];
 };
 
@@ -152,6 +154,27 @@ export const courses: Course[] = [
     status: "open",
   },
   {
+    id: "saline-cap-erprec-skills",
+    title: "Saline Cap (Free Cap) Fitting and ERPrec Recording Skills Course",
+    shortDesc:
+      "Practical training in fitting a saline-free cap and recording with BeeMedic ERPrec, including the client dynamics of a real session.",
+    longDesc:
+      "This course teaches how to fit a saline-free cap and record with BeeMedic ERPrec software. The focus is practical skill: placement, a usable recording, and how a real client changes what you do in the chair.",
+    duration: "To be announced",
+    priceNote: "$50 / processed hour (intro rate)",
+    salesLink: null,
+    category: "Recordings",
+    imageSrc: "/images/clinic-electrode-application.jpg",
+    imageAlt:
+      "Joshua Moore fitting an EEG sensor on a seated client during a clinic session.",
+    imageNote:
+      "Owner clinic photograph of electrode fitting. Course card for saline-cap and ERPrec recording skills.",
+    imageFit: "cover",
+    featured: false,
+    status: "coming-soon",
+    nextUp: true,
+  },
+  {
     id: "vigilance-sleep-neuro-markers",
     title: "Vigilance and Sleep Neuro-Markers",
     shortDesc:
@@ -167,26 +190,6 @@ export const courses: Course[] = [
       "Hands preparing conductive paste in the cups of a red-and-purple EEG cap — recording setup for vigilance and sleep work.",
     imageNote:
       "Owner photograph 5Q8A0113. Course card for Vigilance and Sleep Neuro-Markers.",
-    imageFit: "cover",
-    featured: false,
-    status: "coming-soon",
-  },
-  {
-    id: "ptsd-history-theory-research",
-    title: "PTSD: History, Theory, Research, and Applications",
-    shortDesc:
-      "Stay tuned! Planned module on the history, theory, research, and clinical applications of qEEG and neurofeedback in PTSD.",
-    longDesc:
-      "A planned module covering how PTSD has been understood, what the research actually shows, and how qEEG findings can be applied with judgment in the room.",
-    duration: "To be announced",
-    priceNote: "$50 / processed hour (intro rate)",
-    salesLink: null,
-    category: "Clinical Applications",
-    imageSrc: "/images/clinic-5Q8A0108.png",
-    imageAlt:
-      "Joshua Moore at the clinic desk reviewing multi-channel EEG on two monitors — clinical application of the record.",
-    imageNote:
-      "Owner clinic photograph 5Q8A0108. Reviewing records for clinical application work such as PTSD.",
     imageFit: "cover",
     featured: false,
     status: "coming-soon",

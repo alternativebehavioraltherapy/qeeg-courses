@@ -4,9 +4,10 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { OwnerImage } from "@/components/media/OwnerImage";
 
-function statusLabel(status: Course["status"]) {
-  if (status === "early-access") return "Early access";
-  if (status === "coming-soon") return "In development";
+function statusLabel(course: Course) {
+  if (course.nextUp) return "Coming soon";
+  if (course.status === "early-access") return "Early access";
+  if (course.status === "coming-soon") return "In development";
   return "Open";
 }
 
@@ -30,10 +31,15 @@ export function CourseCard({ course }: { course: Course }) {
         <div className="flex flex-wrap items-center gap-2">
           <Badge variant="outline">{course.category}</Badge>
           <Badge variant={course.status === "coming-soon" ? "outline" : "default"}>
-            {statusLabel(course.status)}
+            {statusLabel(course)}
           </Badge>
         </div>
         <div className="space-y-2">
+          {course.nextUp ? (
+            <p className="text-xs font-medium uppercase tracking-[0.18em] text-accent">
+              Next up
+            </p>
+          ) : null}
           <h3 className="font-display text-2xl leading-snug text-ink">{course.title}</h3>
           <p className="text-[0.98rem] leading-relaxed text-muted">{course.shortDesc}</p>
         </div>
@@ -49,7 +55,7 @@ export function CourseCard({ course }: { course: Course }) {
         </dl>
         {inDevelopment ? (
           <Button disabled className="w-full">
-            In Development
+            {course.nextUp ? "Coming soon" : "In Development"}
           </Button>
         ) : (
           <Button asChild className="w-full">

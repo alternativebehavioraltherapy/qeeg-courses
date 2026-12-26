@@ -8,6 +8,7 @@ import {
   Stethoscope,
 } from "lucide-react";
 import { CourseGrid } from "@/components/courses/CourseGrid";
+import { CourseCard } from "@/components/courses/CourseCard";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { OwnerImage } from "@/components/media/OwnerImage";
 import { PhotoCarousel } from "@/components/media/PhotoCarousel";
@@ -21,7 +22,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { getFeaturedCourses } from "@/data/courses";
+import { getFeaturedCourses, courses } from "@/data/courses";
 import { featuredFaqs } from "@/data/faqs";
 import { site } from "@/data/site";
 import { pageHead } from "@/lib/seo";
@@ -88,6 +89,7 @@ const testimonials = [
 
 function Home() {
   const featured = getFeaturedCourses();
+  const nextUp = courses.find((c) => c.nextUp);
 
   return (
     <SiteLayout>
@@ -174,6 +176,18 @@ function Home() {
           <CourseGrid items={featured} />
         </div>
       </section>
+
+      {nextUp ? (
+        <section className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
+          <p className="text-xs font-medium uppercase tracking-[0.18em] text-accent">
+            Next up
+          </p>
+          <h2 className="mt-3 font-display text-3xl">Coming soon</h2>
+          <div className="mt-8 max-w-md">
+            <CourseCard course={nextUp} />
+          </div>
+        </section>
+      ) : null}
 
       <section className="bg-ink text-accent-fg">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6">

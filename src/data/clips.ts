@@ -57,6 +57,6 @@ export const clips: CourseClip[] = [
     summary:
       "Advertisement for the trauma course: history, theory, research, and skills — neuromarkers, triage before a trauma protocol, and what alpha-theta work can feel like.",
     relatedHref: "https://qeeg.systeme.io/trauma",
-    relatedLabel: "Trauma course — $100",
+    relatedLabel: "Trauma course",
   },
 ];

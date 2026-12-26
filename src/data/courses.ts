@@ -135,9 +135,9 @@ export const courses: Course[] = [
     title:
       "Introduction to Trauma and Neurofeedback: History, Theory, Research, and Skills",
     shortDesc:
-      "A finished 2-hour 15-minute course on neurofeedback for trauma: history, theory, research, and the clinical skills used before a protocol is chosen.",
+      "A practical course for providers learning evidence-based neurofeedback for trauma, with hands-on software training and the clinical skills to carry the work out.",
     longDesc:
-      "This course is an introduction to neurofeedback in trauma work. It covers how the field got here, which neuromarkers are discussed in relation to hypervigilance, reactivity, and PTSD, and why those findings are triaged before a trauma protocol is started. It also covers alpha-theta states, informed consent when a session feels unusual, and the practical skills of applying this material in clinic. Enrollment is on the sales page. The listed price is $200, currently discounted to $100.",
+      "A practical course for providers who want to learn the evidence-based practice of neurofeedback for trauma. It includes hands-on software training and real-world clinical skills for carrying that training out.",
     duration: "2 hours 15 minutes",
     priceNote: "$100 (was $200)",
     salesLink: "https://qeeg.systeme.io/trauma",

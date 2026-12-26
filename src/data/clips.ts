@@ -50,4 +50,13 @@ export const clips: CourseClip[] = [
     relatedHref: "https://qeeg.systeme.io/beelablanding",
     relatedLabel: "BeeLab course",
   },
+  {
+    id: "trauma-neurofeedback-ad",
+    youtubeId: "8DbnNqHbcVw",
+    title: "Introduction to Trauma and Neurofeedback",
+    summary:
+      "Advertisement for the trauma course: history, theory, research, and skills — neuromarkers, triage before a trauma protocol, and what alpha-theta work can feel like.",
+    relatedHref: "https://qeeg.systeme.io/trauma",
+    relatedLabel: "Trauma course — $100",
+  },
 ];

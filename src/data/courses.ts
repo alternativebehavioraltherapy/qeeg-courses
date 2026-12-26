@@ -131,6 +131,27 @@ export const courses: Course[] = [
     status: "open",
   },
   {
+    id: "trauma-neurofeedback-intro",
+    title:
+      "Introduction to Trauma and Neurofeedback: History, Theory, Research, and Skills",
+    shortDesc:
+      "A finished 2-hour 15-minute course on neurofeedback for trauma: history, theory, research, and the clinical skills used before a protocol is chosen.",
+    longDesc:
+      "This course is an introduction to neurofeedback in trauma work. It covers how the field got here, which neuromarkers are discussed in relation to hypervigilance, reactivity, and PTSD, and why those findings are triaged before a trauma protocol is started. It also covers alpha-theta states, informed consent when a session feels unusual, and the practical skills of applying this material in clinic. Enrollment is on the sales page. The listed price is $200, currently discounted to $100.",
+    duration: "2 hours 15 minutes",
+    priceNote: "$100 (was $200)",
+    salesLink: "https://qeeg.systeme.io/trauma",
+    category: "Clinical Applications",
+    imageSrc: "/images/clinic-5Q8A0143.png",
+    imageAlt:
+      "A clinician fitting a red EEG cap on a seated client — clinic photograph for the trauma and neurofeedback course.",
+    imageNote:
+      "Owner photograph 5Q8A0143. Course card for Introduction to Trauma and Neurofeedback.",
+    imageFit: "cover",
+    featured: true,
+    status: "open",
+  },
+  {
     id: "vigilance-sleep-neuro-markers",
     title: "Vigilance and Sleep Neuro-Markers",
     shortDesc:

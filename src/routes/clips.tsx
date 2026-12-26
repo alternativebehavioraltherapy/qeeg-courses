@@ -10,7 +10,7 @@ export const Route = createFileRoute("/clips")({
     pageHead({
       title: "Course Clips",
       description:
-        "Watch short qEEG Courses clips: phenotypes orientation, the Foundations series, and BeeLab intro. Then open the full catalog.",
+        "Watch short qEEG Courses clips: phenotypes, BeeLab, and the trauma and neurofeedback course. Then open the full catalog.",
       path: "/clips",
     }),
   component: ClipsPage,
